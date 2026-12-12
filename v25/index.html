@@ -1680,8 +1680,8 @@
     } else if (bgmEl && isFinite(bgmEl.duration) && bgmEl.duration > 0) {
       pos = bgmEl.currentTime; dur = bgmEl.duration;
     } else return;
-    var fin = Math.min(1, pos / 2.6);
-    var fout = Math.min(1, Math.max(0, dur - pos) / 3.2);
+    var fin = Math.min(1, pos / 1.8);
+    var fout = Math.min(1, Math.max(0, dur - pos) / 2.6);
     var g = BGM_BASE * Math.min(fin, fout);
     if (acGain) { try { acGain.gain.value = g; } catch (e) {} }
     if (bgmEl) { try { bgmEl.volume = g; } catch (e) {} }
